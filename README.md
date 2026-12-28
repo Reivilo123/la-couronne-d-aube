@@ -9,3 +9,7 @@ Un jeu d'aventure en blocs : explore, récolte, bâtis, et reprends la couronne 
 3. Garde les deux fichiers ensemble : le jeu se met à jour tout seul à chaque lancement.
 
 Fait avec [Godot Engine](https://godotengine.org/license) (licence MIT).
+
+## Droits d'auteur
+
+© 2026 Reivilo. Tous droits réservés. Le code, les dessins, les textes, les sons et les musiques du jeu ne peuvent pas être copiés, modifiés, redistribués ou vendus sans accord écrit. Télécharger le jeu ici et y jouer gratuitement est permis.
